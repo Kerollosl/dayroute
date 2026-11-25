@@ -21,3 +21,10 @@ playwright-report/
 .idea/
 .DS_Store
 .impeccable/
+
+# Agent instruction files (local only)
+CLAUDE.md
+AGENTS.md
+.claude/
+.codex/
+.agents/
